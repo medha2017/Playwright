@@ -1,4 +1,10 @@
 
+/* ASSIGNMENT 02
+- Page Fixture: The page fixture provides a ready-to-use browser page (tab) for writing and executing test actions without manually launching a browser or creating a page.
+- Browser Context: A browser context is an independent browser session container. It manages session-specific data such as cookies, local storage, and permissions.
+- Fresh Context: A fresh browser context starts with isolated state, meaning it does not share cookies, local storage, or session data with other contexts.
+*/
+
 const {test, expect} = require('@playwright/test')
 
 test('Assignment 02', async ({browser,page}) => {

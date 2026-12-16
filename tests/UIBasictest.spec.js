@@ -1,6 +1,6 @@
 const {test, expect} = require('@playwright/test');
-const { sign } = require('node:crypto');
-const { text } = require('node:stream/consumers');
+//const { sign } = require('node:crypto');
+//const { text } = require('node:stream/consumers');
 
 test('Browser Context Playwright Test', async ({browser}) => {
     const context = await browser.newContext();
@@ -105,7 +105,7 @@ test('UI Controls Playwright Test', async ({page}) => {
 
 })
 
-test.only('Child Window Playwright Script', async ({browser}) => {
+test('Child Window Playwright Script', async ({browser}) => {
 
     
     const context = await browser.newContext();
