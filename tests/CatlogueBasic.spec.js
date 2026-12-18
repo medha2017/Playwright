@@ -1,4 +1,6 @@
 
+//UI validations
+
 const {test, expect} = require('@playwright/test')
 
 test ('Product Catalogue Read', async ({page}) => {
@@ -29,7 +31,7 @@ test ('Product Catalogue Read', async ({page}) => {
        }
     }
 
-    // Click Cart
+    // Click Cart- **************
     await page.locator("[routerlink*='cart']").click();
 
     //Cart itmes page validation
@@ -75,6 +77,7 @@ test ('Product Catalogue Read', async ({page}) => {
    const orderId = await page.locator(".em-spacer-1 .ng-star-inserted").textContent();
    console.log(orderId);
 
+   //Click ORDER - **************
    await page.locator("button[routerlink*='myorders']").click();
    await page.locator("tbody").waitFor();
    const rows = await page.locator("tbody tr");
